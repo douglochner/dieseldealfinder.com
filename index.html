@@ -124,6 +124,10 @@
   .hint.warn{color:var(--orange-dark);font-weight:700}
   @media (prefers-color-scheme: dark){ .hint.warn{color:var(--amber)} }
 
+  .used-meta{color:var(--muted);font-size:.9rem;margin:0}
+  .used-note{color:var(--muted);font-size:.9rem;margin:0}
+  .used-note b{color:var(--ink)}
+
   /* boards + checklist */
   .boards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
   .board{background:var(--dark);color:#fff;border-radius:14px;padding:20px;text-decoration:none;display:block}
@@ -158,6 +162,7 @@
     <nav class="topnav">
       <a href="#marketplace">Marketplace</a>
       <a href="#deals">New Parts Deals</a>
+      <a href="#fresh-used">Fresh Used Finds</a>
       <a href="#boards">Clearance Boards</a>
       <a href="#checklist">Before You Buy</a>
     </nav>
@@ -233,7 +238,7 @@
 
       <div class="stats">
         <div class="stat"><b>Nationwide</b><span>Used parts search</span></div>
-        <div class="stat"><b>12</b><span>Deals on the board</span></div>
+        <div class="stat"><b>21</b><span>Deals on the board</span></div>
         <div class="stat"><b>Dec 10, 2026</b><span>Prices checked</span></div>
       </div>
     </div>
@@ -251,8 +256,8 @@
 
   <section id="deals">
     <div class="sec-head"><span class="tag">New</span><h2>New Parts Deals</h2></div>
-    <p class="sec-sub">Clearance and sale prices spotted at diesel parts retailers on <strong>December 10, 2026</strong>. Fresh finds are added as they're spotted, so confirm the price and your fitment on the retailer's page before you order. The Marketplace searches above always show current listings.</p>
-    <p class="freshness" id="freshness">Prices checked <strong>December 10, 2026</strong> — next refresh due about 6 hours after that check. This page doesn't update itself between refreshes, so treat the board as a dated snapshot and confirm price and stock at the retailer.</p>
+    <p class="sec-sub">Clearance and sale prices spotted at diesel parts retailers on <strong>December 10, 2026, about 3:30 PM ET</strong>. Fresh finds are added as they're spotted, so confirm the price and your fitment on the retailer's page before you order. The Marketplace searches above always show current listings.</p>
+    <p class="freshness" id="freshness">Prices checked <strong>December 10, 2026, about 3:30 PM ET</strong> — 21 deals on the board (10 new-parts retailer deals + 11 fresh used finds). Next refresh due about 1 hour after that check. This page doesn't update itself between refreshes, so treat the board as a dated snapshot and confirm price and stock with the seller.</p>
     <div class="toolbar">
       <div class="pills" id="pills" role="group" aria-label="Filter by engine">
         <button class="pill" data-filter="all" aria-pressed="true">All engines</button>
@@ -272,6 +277,112 @@
     </div>
     <div class="grid" id="dealGrid"></div>
     <p class="empty" id="dealEmpty" hidden>No deals match that filter. Try another engine or clear the search.</p>
+  </section>
+
+  <section id="fresh-used">
+    <div class="sec-head"><span class="tag">Used · Just listed</span><h2>Fresh Used Finds</h2></div>
+    <p class="sec-sub">11 Facebook Marketplace deals verified Available on <strong>December 10, 2026, about 3:30 PM ET</strong> and listed within the last ~24 hours, sorted closest-first by distance from Perry, GA. Used parts sell fast — confirm availability, condition and fitment with the seller before you drive.</p>
+    <div class="grid">
+      <a class="deal" href="https://www.facebook.com/marketplace/item/1025808049949072/" target="_blank" rel="noopener">
+        <div class="row"><span class="retailer">Facebook Marketplace</span><span class="save">~90 mi</span></div>
+        <h3>2011 F-250 6.7L Turbo</h3>
+        <p class="used-meta">Fairburn, GA · ~90 mi from Perry, GA · listed about 1 hour ago</p>
+        <p class="used-meta">Seller: Cc Kristian (4.7 stars, 32 reviews)</p>
+        <p class="used-note">Used–Good, vs ~$1,500+ new.</p>
+        <div class="price"><b>$350</b></div>
+        <span class="view">View listing on Marketplace →</span>
+      </a>
+      <a class="deal" href="https://www.facebook.com/marketplace/item/1488065126820415/" target="_blank" rel="noopener">
+        <div class="row"><span class="retailer">Facebook Marketplace</span><span class="save">~96 mi</span></div>
+        <h3>2008–2010 Ford 6.4L Diesel Injectors, set of 8, reman cores</h3>
+        <p class="used-meta">Loganville, GA · ~96 mi from Perry, GA · listed about 1 hour ago</p>
+        <p class="used-meta">Seller: Tarcisio Herrera</p>
+        <p class="used-note">Caveat: sold as cores for rebuilding/core exchange, not bench-tested.</p>
+        <div class="price"><b>$400</b></div>
+        <span class="view">View listing on Marketplace →</span>
+      </a>
+      <a class="deal" href="https://www.facebook.com/marketplace/item/1143179508325642/" target="_blank" rel="noopener">
+        <div class="row"><span class="retailer">Facebook Marketplace</span><span class="save">~187 mi</span></div>
+        <h3>2015 F-250 6.7L Turbo</h3>
+        <p class="used-meta">Pelham, AL · ~187 mi from Perry, GA · listed 22 hours ago</p>
+        <p class="used-meta">Seller: William D Martinez (4.3 stars, 11 reviews)</p>
+        <p class="used-note">Working, just over 100k miles, removed for a stage 2 turbo upgrade.</p>
+        <div class="price"><b>$400</b></div>
+        <span class="view">View listing on Marketplace →</span>
+      </a>
+      <a class="deal" href="https://www.facebook.com/marketplace/item/1891905231819083/" target="_blank" rel="noopener">
+        <div class="row"><span class="retailer">Facebook Marketplace</span><span class="save">~198 mi</span></div>
+        <h3>70 HP 5.9L Injectors, set of 6, brand new</h3>
+        <p class="used-meta">Cleveland, TN · ~198 mi from Perry, GA · listed 23 hours ago</p>
+        <p class="used-meta">Seller: TJ Wallice (4.6 stars, 105 reviews)</p>
+        <p class="used-note">Still in original packaging; seller sold the truck before installing.</p>
+        <div class="price"><b>$400</b></div>
+        <span class="view">View listing on Marketplace →</span>
+      </a>
+      <a class="deal" href="https://www.facebook.com/marketplace/item/1012974711370925/" target="_blank" rel="noopener">
+        <div class="row"><span class="retailer">Facebook Marketplace</span><span class="save">~273 mi</span></div>
+        <h3>HE300VG Turbo Core with Actuator, 2016 Ram 2500 6.7L</h3>
+        <p class="used-meta">Mooresville, NC · ~273 mi from Perry, GA · listed 22 hours ago</p>
+        <p class="used-meta">Seller: Kyle Ringwald (joined 2010, very responsive)</p>
+        <p class="used-note">Caveat: sold as a rebuildable core, actuator was starting to act up, local pickup only.</p>
+        <div class="price"><b>$450 OBO</b></div>
+        <span class="view">View listing on Marketplace →</span>
+      </a>
+      <a class="deal" href="https://www.facebook.com/marketplace/item/2107951249837121/" target="_blank" rel="noopener">
+        <div class="row"><span class="retailer">Facebook Marketplace</span><span class="save">~282 mi</span></div>
+        <h3>Garrett Turbo, off 2004 F-250 6.0L diesel</h3>
+        <p class="used-meta">Lascassas, TN · ~282 mi from Perry, GA · listed 4 hours ago</p>
+        <p class="used-meta">Seller: Cody Wilson (4.5 stars, 16 reviews)</p>
+        <p class="used-note">Bought new in 2023, used about 2 hours, like new.</p>
+        <div class="price"><b>$700 OBO</b></div>
+        <span class="view">View listing on Marketplace →</span>
+      </a>
+      <a class="deal" href="https://www.facebook.com/marketplace/item/1217155207590239/" target="_blank" rel="noopener">
+        <div class="row"><span class="retailer">Facebook Marketplace</span><span class="save">~321 mi</span></div>
+        <h3>Allison 1000 Transmission, 5-speed incl. torque converter</h3>
+        <p class="used-meta">Tampa, FL · ~321 mi from Perry, GA · listed 4 hours ago</p>
+        <p class="used-meta">Seller: Bryce Oinh</p>
+        <p class="used-note">Caveat: no year, mileage, or working condition stated.</p>
+        <div class="price"><b>$700</b></div>
+        <span class="view">View listing on Marketplace →</span>
+      </a>
+      <a class="deal" href="https://www.facebook.com/marketplace/item/1143476965262388/" target="_blank" rel="noopener">
+        <div class="row"><span class="retailer">Facebook Marketplace</span><span class="save">~335 mi</span></div>
+        <h3>68RFE Transmission</h3>
+        <p class="used-meta">Columbia, KY · ~335 mi from Perry, GA · listed 17 hours ago</p>
+        <p class="used-meta">Seller: Brandon Green</p>
+        <p class="used-note">Seller says it shifts good. Caveat: seller joined Facebook in 2026 with no rating, and the photos show the truck, not the transmission itself.</p>
+        <div class="price"><b>$2,000 OBO</b></div>
+        <span class="view">View listing on Marketplace →</span>
+      </a>
+      <a class="deal" href="https://www.facebook.com/marketplace/item/1119330724433396/" target="_blank" rel="noopener">
+        <div class="row"><span class="retailer">Facebook Marketplace</span><span class="save">~346 mi</span></div>
+        <h3>LB7 Fuel Injectors, set of 8</h3>
+        <p class="used-meta">Collins, MS · ~346 mi from Perry, GA · listed 8 hours ago</p>
+        <p class="used-meta">Seller: Smith Sasser</p>
+        <p class="used-note">Bosch reman injectors plus new crush washers and injector cups. Caveat: pulled because cylinder 4 balance rate was high from a pinched o-ring; seller joined 2024, no rating shown.</p>
+        <div class="price"><b>$400</b></div>
+        <span class="view">View listing on Marketplace →</span>
+      </a>
+      <a class="deal" href="https://www.facebook.com/marketplace/item/29426792056980720/" target="_blank" rel="noopener">
+        <div class="row"><span class="retailer">Facebook Marketplace</span><span class="save">~405 mi</span></div>
+        <h3>K16 High-Pressure Diesel Fuel Injection Pump, 6.4L</h3>
+        <p class="used-meta">Munford, TN · ~405 mi from Perry, GA · listed 8 hours ago</p>
+        <p class="used-meta">Seller: Preston Lindsey</p>
+        <p class="used-note">Removed from a good-working 2008 Ford Super Duty 6.4L; includes drive gear, rear cover, gasket and bolts.</p>
+        <div class="price"><b>$200</b></div>
+        <span class="view">View listing on Marketplace →</span>
+      </a>
+      <a class="deal" href="https://www.facebook.com/marketplace/item/1103352229404844/" target="_blank" rel="noopener">
+        <div class="row"><span class="retailer">Facebook Marketplace</span><span class="save">~442 mi</span></div>
+        <h3>ARP Main Stud Kit, 6.4L diesel, part number 150-5802, new</h3>
+        <p class="used-meta">Craigsville, WV · ~442 mi from Perry, GA · listed 3 hours ago</p>
+        <p class="used-meta">Seller: Chris Mallett (5 stars, 19 reviews)</p>
+        <p class="used-note">Note: main studs, not head studs.</p>
+        <div class="price"><b>$150</b></div>
+        <span class="view">View listing on Marketplace →</span>
+      </a>
+    </div>
   </section>
 
   <section id="boards">
@@ -311,7 +422,7 @@
 <footer>
   <div class="wrap">
     <b>Diesel <span>Deal</span> Finder</b>
-    <p>dieseldealfinder.com — great deals on great new and used diesel parts. Deal prices were checked December 10, 2026 and will change; always confirm price, stock and fitment with the seller. Not affiliated with any engine manufacturer or Facebook.</p>
+    <p>dieseldealfinder.com — great deals on great new and used diesel parts. Deal prices were checked December 10, 2026, about 3:30 PM ET, and will change; always confirm price, stock and fitment with the seller. Not affiliated with any engine manufacturer or Facebook.</p>
   </div>
 </footer>
 
@@ -664,14 +775,12 @@
   /* ---------- new parts deals (checked Dec 10, 2026) ---------- */
   /* Each deal links to its own product page, not a generic clearance list. */
   var deals = [
-    {name:"DAP Billet Tappet Cover", fit:"1989–2002 Dodge Ram 5.9L 12 & 24-valve", retailer:"Diesel Auto Power", price:180, was:279, engines:["12v","24v"], url:"https://www.dieselautopower.com/dap-billet-tappet-cover-29833.html"},
     {name:"ARP Custom Age 625+ Head Studs", fit:"1998.5–2024 5.9L / 6.7L diesel", retailer:"Diesel Part Deals", price:1299.99, was:1599.99, engines:["24v","59cr","67"], url:"https://dieselpartdeals.com/collections/2013-2018-cummins-engine-parts/products/arp-custom-age-625-head-studs-1998-5-2022-cummins"},
     {name:"Fleece Performance CP3K Injection Pump", fit:"2007.5–2018 Dodge Ram 6.7L diesel", retailer:"Diesel Auto Power", price:1189.15, was:1399, engines:["67"], url:"https://www.dieselautopower.com/6-7l-cummins-cp3k-07-5-16"},
     {name:"Fleece Performance CP3K Injection Pump", fit:"2003–2007 Dodge Ram 5.9L diesel", retailer:"Diesel Auto Power", price:1231.65, was:1449, engines:["59cr"], url:"https://www.dieselautopower.com/5-9l-cummins-cp3k-03-07"},
     {name:"Fleece PowerFlo 750 Fuel System", fit:"2007.5–2018 Dodge Ram 6.7L diesel", retailer:"Diesel Auto Power", price:1699.15, was:1999, engines:["67"], url:"https://www.dieselautopower.com/6-7l-cummins-powerflo-750-07-5-16"},
     {name:"Fleece Intake Horn & Grid Heater Kit", fit:"2007.5–2024 Ram 2500–5500 6.7L diesel", retailer:"Thoroughbred Diesel", price:509.15, was:599, engines:["67"], url:"https://thoroughbreddiesel.com/fleece-intake-and-grid-heater-kit-07-24-dodge-ram-2500-5500-cummins-67l"},
     {name:"Calibrated Power Stealth Mach Hybrid Turbo", fit:"2003–2007 Dodge Ram 5.9L diesel", retailer:"Thoroughbred Diesel", price:1755, was:1950, engines:["59cr"], url:"https://www.thoroughbreddiesel.com/calibrated-power-stealth-mach-hybrid-turbocharger-03-07-dodge-ram-cummins-59l/"},
-    {name:"Stainless Diesel HE351CW Drop-In Turbo (60/60)", fit:"2003–2007 Dodge Ram 2500/3500 5.9L diesel", retailer:"Thoroughbred Diesel", price:1173.88, was:1266.70, engines:["59cr"], url:"https://www.thoroughbreddiesel.com/stainless-diesel-drop-in-performance-turbo-he351cw-5blade-compressor-60-60-2003-2007-5-9-cummins-10-blade-turbine-500-max-hp-sdc0009/"},
     {name:"Edge Insight CTS3 Monitor with Dash Pod", fit:"2003–2005 Dodge 5.9L diesel", retailer:"Thoroughbred Diesel", price:587.50, was:653.90, engines:["59cr"], url:"https://www.thoroughbreddiesel.com/edge-insight-cts3-dash-pod-combo-03-05-dodge-5-9l-cummins/"},
     {name:"XDP Fuel Filter Adapter with CAT 1R-0750 Filter", fit:"2010–2018 Dodge 6.7L diesel", retailer:"NorCal Diesel Performance", price:239.95, was:287.94, engines:["67"], url:"https://norcaldieselperformance.com/i-30515275-fuel-filter-adapter-with-cat-1r-0750-filter-10-18-dodge-cummins-6-7l-cat-filter-adapter-xd381-xdp.html"},
     {name:"DAP 90HP Performance Injectors 7x0.0085 VCO", fit:"1998.5–2002 Dodge Ram 5.9L 24-valve", retailer:"Diesel Auto Power", price:369, was:null, engines:["24v"], url:"https://www.dieselautopower.com/diesel-auto-power-90hp-performance-injectors-7x0-0085-vco-vp7x85-vco"},
@@ -740,11 +849,11 @@
     render();
   });
   (function(){
-    var checked = new Date(Date.UTC(2026, 11, 10, 18, 24)); /* Dec 10, 2026 check */
+    var checked = new Date(Date.UTC(2026, 11, 10, 20, 30)); /* Dec 10, 2026, about 3:30 PM ET check */
     if (Date.now() - checked.getTime() > 24 * 60 * 60 * 1000) {
       var f = document.getElementById("freshness");
       f.className = "freshness stale";
-      f.innerHTML = "Heads up: these prices were checked <strong>December 10, 2026</strong> and this board is now more than a day old — some deals may have sold out or changed price. Confirm at the retailer before ordering. The Marketplace searches above always show current listings.";
+      f.innerHTML = "Heads up: these prices were checked <strong>December 10, 2026, about 3:30 PM ET</strong> and this board is now more than a day old — some deals may have sold out or changed price. Confirm at the retailer before ordering. The Marketplace searches above always show current listings.";
     }
   })();
   sortSel.addEventListener("change", render);
